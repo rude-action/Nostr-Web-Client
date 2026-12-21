@@ -13,7 +13,6 @@ python -m http.server 8123   # http://127.0.0.1:8123 をブラウザで開く
 ```
 
 GitHub Pages / Netlify / Cloudflare Pages でもそのまま動きます(https または localhost 推奨)。
-端末版CLI `nostrchat.py`(投稿+暗号化DM)も同梱 — `py nostrchat.py --selftest` でセルフテスト。
 
 ## 主な機能
 
@@ -57,7 +56,6 @@ GitHub Pages / Netlify / Cloudflare Pages でもそのまま動きます(https �
 ```
 index.html            UI構造・アイコンスプライト・各モーダル
 style.css             テーマ・リスト/Masonry・DM・ウォレット・レスポンシブ
-nostrchat.py          端末版CLI(投稿+暗号化DM)
 js/app.js             本体(状態・ルータ・描画・Zap・QRウォレット・DM・グループ)
 js/nostr.js           bech32(NIP-19)+リレープール
 js/signer.js          BIP340 schnorr署名・イベントID
