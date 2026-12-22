@@ -8,8 +8,10 @@ Nostrリレーのリアルタイム投稿を流す、ミニマルなSNS風Webビ
 
 ## 起動
 
+ビルド不要の静的サイトなので、任意の静的ファイルサーバーで配信してください。
+
 ```bash
-python -m http.server 8123   # http://127.0.0.1:8123 をブラウザで開く
+npx http-server -p 8123   # http://127.0.0.1:8123 をブラウザで開く(Node.js が必要)
 ```
 
 GitHub Pages / Netlify / Cloudflare Pages でもそのまま動きます(https または localhost 推奨)。
