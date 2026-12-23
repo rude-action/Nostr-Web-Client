@@ -1,3 +1,6 @@
+<img width="1882" height="872" alt="image" src="https://github.com/user-attachments/assets/317b0cbb-47fc-43d4-af6e-8a57fa0ef77f" />
+
+
 # Nostalgic
 
 Nostrリレーのリアルタイム投稿を流す、ミニマルなSNS風Webビューア。
